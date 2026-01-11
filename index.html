@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+   
+    </style>
+</head>
+<body>
+    <div id="container">
+        <h1>Jeetesh</h1>
+        <p id="about">Hi, I am Learning <span id="hightlight">MERN Stack</span> Development</p>
+        <div id="skills">
+            <p id="skill">HTML</p>
+            <p id="skill">CSS</p>
+            <p id="skill">Javascript</p>
+        </div>
+        <div id="actions">
+            <button onclick="showAbout()">About Us</button>
+            <button onclick="showCert()">Certificates</button>
+            <button onclick="showContact()">Contact Us</button>
+            <button onclick="Projects()">Projects</button>
+        </div>
+    <div id="content"></div>
+    </div>
+
+
+    <script>
+        let contentBox = document.getElementById("content")
+        function showAbout()
+        {
+            contentBox.style.display = "block";
+            contentBox.innerHTML = " I am studying Computer Science Engineering ";
+        }
+         function showCert()
+        {
+            contentBox.style.display = "block";
+            contentBox.innerHTML = " Java Full Stack Developer ";
+        }
+         function showContact()
+        {
+            contentBox.style.display = "block";
+            contentBox.innerHTML = " 74209XXXXX ";
+        }
+         function Projects()
+        {
+            contentBox.style.display = "block";
+            contentBox.innerHTML = " Virtual Banking System, Emirates ";
+        }
+
+
+
+
+
+
+    </script>
+</body>
+</html>
